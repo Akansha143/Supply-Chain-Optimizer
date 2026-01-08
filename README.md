@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚛 Advanced Supply Chain Optimizer
 
 A modern, interactive supply chain optimization tool built with React and powered by Mixed Integer Programming (MIP) algorithms. Features real-time optimization, advanced analytics, and a beautiful glassmorphic UI.
@@ -223,3 +224,6 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 ---
 
 **Built with ❤️ for supply chain optimization**
+=======
+# Supply-Chain-Optimizer
+>>>>>>> e6aa085e232f5ca1bdbc914ae5b31c9e71739923
